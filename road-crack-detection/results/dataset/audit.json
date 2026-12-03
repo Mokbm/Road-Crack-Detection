@@ -1,0 +1,1494 @@
+{
+  "pairs": [
+    {
+      "id": "001",
+      "image": "image/001.jpg",
+      "mask": "groundTruth/001.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1831,
+      "image_sha256": "a5f8b96500502002fe79efa35885397b75cea3d411b4c0ace552fff2ba8b66d9",
+      "mask_sha256": "a546942b5ca8e439054b5ca36e0a2058e7607cafc3a318d8b064cd7ff5ccd9f2",
+      "status": "included"
+    },
+    {
+      "id": "002",
+      "image": "image/002.jpg",
+      "mask": "groundTruth/002.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 4999,
+      "image_sha256": "3e52ebf061852580febd4eddf6d89bcb1ea7303f316af1d572dce67d6500ab95",
+      "mask_sha256": "853b75f69d442aad45cb6f2a9d49f1513297c09abc7b13eb50326e1749f5b171",
+      "status": "included"
+    },
+    {
+      "id": "003",
+      "image": "image/003.jpg",
+      "mask": "groundTruth/003.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2429,
+      "image_sha256": "8dd95ccba1f5b4c58bbbb312b4aea781146ac20adcab99564e077df5d0cd9125",
+      "mask_sha256": "c199761f490b7488dafeae24e06ca6ac9f018d4274edf3e26ca4b5e40e66bf38",
+      "status": "included"
+    },
+    {
+      "id": "004",
+      "image": "image/004.jpg",
+      "mask": "groundTruth/004.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2017,
+      "image_sha256": "3ea0866d6b199dbe645288ec6ee481044ea7fdf75c6cacd290d5089469c8e536",
+      "mask_sha256": "22ea7f71895824375514cc7ae3c6e2323446c631e52cbf9b749ec4b50d2f8951",
+      "status": "included"
+    },
+    {
+      "id": "005",
+      "image": "image/005.jpg",
+      "mask": "groundTruth/005.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1741,
+      "image_sha256": "7c0ed652e868d1194e08b97597825c66214cf146455c143df7833229299d0634",
+      "mask_sha256": "b354b7257e178f1589a520907a2206be479c0b6b3e17a3751e89125cfac5b4fd",
+      "status": "included"
+    },
+    {
+      "id": "006",
+      "image": "image/006.jpg",
+      "mask": "groundTruth/006.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1731,
+      "image_sha256": "19d7594291a7c276b3ecf0e5bde918ff3f1cfa5e5268f83958ed1ee69ddda14e",
+      "mask_sha256": "29c3e8f916f991847af5d0b6f33e61259537c1ec363b5a17329e34938af98ad7",
+      "status": "included"
+    },
+    {
+      "id": "007",
+      "image": "image/007.jpg",
+      "mask": "groundTruth/007.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1416,
+      "image_sha256": "e20991fc1728bc815ed353dc257a89abbe723c57ae559eb7511873645393dd4f",
+      "mask_sha256": "24bd730f9df4306143d4ecc7bec3da846141e4b2c61c112e70bc5854d2152ef9",
+      "status": "included"
+    },
+    {
+      "id": "008",
+      "image": "image/008.jpg",
+      "mask": "groundTruth/008.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2562,
+      "image_sha256": "4b3f9f97812a5000de1bb37499fac9c52a0e447807c1c7bd9daa1f938b8d7a12",
+      "mask_sha256": "9d97687455f5c86cce53779fa8aa1b583bda89f4252087b5e77ec05570408b50",
+      "status": "included"
+    },
+    {
+      "id": "009",
+      "image": "image/009.jpg",
+      "mask": "groundTruth/009.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2031,
+      "image_sha256": "51e586e9e96f54b7dc784c82ead93c223d57ca9f4e59acce5c1887696da95d00",
+      "mask_sha256": "d9ab3625c67f3d499909cfa9fb207a1e4e0c14e07f9660820093c87619dc8b52",
+      "status": "included"
+    },
+    {
+      "id": "010",
+      "image": "image/010.jpg",
+      "mask": "groundTruth/010.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1953,
+      "image_sha256": "e1fe734e81e45237c4de8ea052c5c1d5f6e17374391ee0418949029e495593a9",
+      "mask_sha256": "b4b690fd6364e95f14c03e4347711ba19edbe5adafcf588ce6364fb58ec563a7",
+      "status": "included"
+    },
+    {
+      "id": "011",
+      "image": "image/011.jpg",
+      "mask": "groundTruth/011.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1370,
+      "image_sha256": "5022039e0782b76fe9499856b0da26f1a80d079e327f2c67e163467fe2edb1a9",
+      "mask_sha256": "4792cf141a0b87b59f972146b43c306fc7c4e0df43677eb685be0737053599bf",
+      "status": "included"
+    },
+    {
+      "id": "012",
+      "image": "image/012.jpg",
+      "mask": "groundTruth/012.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 5668,
+      "image_sha256": "cc3afaafe560d643288d05617e4dca17b48eb023d4ba84fd08290f5af3d66f00",
+      "mask_sha256": "471a1eda58cd859ba2cb977ffd83a485068ed8421b6d56fa04198269defb198f",
+      "status": "included"
+    },
+    {
+      "id": "013",
+      "image": "image/013.jpg",
+      "mask": "groundTruth/013.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 4586,
+      "image_sha256": "0b7beb114d62d56d93d35b7dc5d4709e0ed0bf842f774ea16e5bb23914fe8ed0",
+      "mask_sha256": "97071e01bbc6f9629b3986dbf74206e6c8c5abe7940b45b505506258c2cbb1c8",
+      "status": "included"
+    },
+    {
+      "id": "014",
+      "image": "image/014.jpg",
+      "mask": "groundTruth/014.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1389,
+      "image_sha256": "b7f48d6972831551bb9593a69c63834f802b35a8997d82a12aeafd25deed1bbd",
+      "mask_sha256": "ed3bebcbe89d3e1c52c20782fd34bf303188f53a845025cc2e073bbfee44c3d4",
+      "status": "included"
+    },
+    {
+      "id": "015",
+      "image": "image/015.jpg",
+      "mask": "groundTruth/015.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 989,
+      "image_sha256": "19e0748ab1f031565e07fc85db9bca18ff32da871266dd310c6773a8d5279985",
+      "mask_sha256": "6d033db7c4116854b763341a0a82945ef51ad79f78f5f83e25496c93a55afd98",
+      "status": "included"
+    },
+    {
+      "id": "016",
+      "image": "image/016.jpg",
+      "mask": "groundTruth/016.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1386,
+      "image_sha256": "c14bd76152842cdda13ed98f3062b0efe807fb47e7b156974d5f34c69f89f552",
+      "mask_sha256": "61d81dae484aab0953cbe5459124630d36014eca3be15afe982a281eaa1b87a2",
+      "status": "included"
+    },
+    {
+      "id": "017",
+      "image": "image/017.jpg",
+      "mask": "groundTruth/017.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1288,
+      "image_sha256": "fd6e0794967f94f24b180f7884110fe83dd65bb868d502d7725183625f88d8fd",
+      "mask_sha256": "d0fc7efc1d7b50f73827bebf3da5f020758f2191fc6ffbacf89150f6cd3f889d",
+      "status": "included"
+    },
+    {
+      "id": "018",
+      "image": "image/018.jpg",
+      "mask": "groundTruth/018.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1898,
+      "image_sha256": "d81c2cb9834ce2a72fee54d71dc6311f81dca01f66e5554baad6dcd91e554ddd",
+      "mask_sha256": "56db414acb340c41d05bcd2f08fd2bbec6b312dd701a83628ba851155a5464ba",
+      "status": "included"
+    },
+    {
+      "id": "019",
+      "image": "image/019.jpg",
+      "mask": "groundTruth/019.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 3699,
+      "image_sha256": "024ed82367142c0b856581422b6be19fa58f0314b4ea81522e813e57e4e3ce69",
+      "mask_sha256": "e58aa61da4c441b9304d75873920fe58ac7011d813b8108afe41569d357ba319",
+      "status": "included"
+    },
+    {
+      "id": "020",
+      "image": "image/020.jpg",
+      "mask": "groundTruth/020.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1919,
+      "image_sha256": "d5b9eff3a827584f9089aa89ca027b0ccdc57617e51f860ae5d0cd9dbce8b74a",
+      "mask_sha256": "f39750d88bef9f46dcd8d09f9c3cf6699862acb3663bc420029e1f0913f7892e",
+      "status": "included"
+    },
+    {
+      "id": "021",
+      "image": "image/021.jpg",
+      "mask": "groundTruth/021.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 3500,
+      "image_sha256": "0ea912fb823b25ba7fdcb10c23d00d1d2733a2aabe7ab0d52a61621a36373cfb",
+      "mask_sha256": "7b34de5f4a547c28918bb4687e290032c7ad13a0111fc3d0bd9a8e1aa4346b25",
+      "status": "included"
+    },
+    {
+      "id": "022",
+      "image": "image/022.jpg",
+      "mask": "groundTruth/022.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 4351,
+      "image_sha256": "a02e3de84f08174dabcca9d49a3c0e9070f37162da93cf0ee325349f6dfafa35",
+      "mask_sha256": "b220b7bdad6085899d26ef53fc2d661e4bfccc402767a30a30cbd7ffe51646e7",
+      "status": "included"
+    },
+    {
+      "id": "023",
+      "image": "image/023.jpg",
+      "mask": "groundTruth/023.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 5552,
+      "image_sha256": "687e182db55d9c601ae94e1c129312f36d87fb61e5064551cefd5667a368c0fb",
+      "mask_sha256": "5a7cff0d5f2a1bfb422a3f8b6716bf187fabd9df44081a8cda7a5d68df5f4820",
+      "status": "included"
+    },
+    {
+      "id": "024",
+      "image": "image/024.jpg",
+      "mask": "groundTruth/024.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 3517,
+      "image_sha256": "9123a4856875b63878795aee034896563f5e1a80da90edfa1be20144242121e6",
+      "mask_sha256": "58cbeecf6d67d6775c633811dcfde8394269753e3ee776ce4ca4bd1b3124ee07",
+      "status": "included"
+    },
+    {
+      "id": "025",
+      "image": "image/025.jpg",
+      "mask": "groundTruth/025.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1486,
+      "image_sha256": "8dae90bbfbd93f6830ee27af68deab6d7b33ea0d2805188672c3c3c36dbadb17",
+      "mask_sha256": "01a3e986e0f08d00edf16a392d4d82f1d8de75af84404d25371c2cc15ea718dc",
+      "status": "included"
+    },
+    {
+      "id": "026",
+      "image": "image/026.jpg",
+      "mask": "groundTruth/026.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1728,
+      "image_sha256": "afb198e92349f6f92ef206a0a252e4a0f1ced35f7ede4d4ade0d1e7a09fe69e8",
+      "mask_sha256": "30ca39a37752e4dbbe133bc0304f5bc970d886fdbb450108e8745d44ff0e309d",
+      "status": "included"
+    },
+    {
+      "id": "027",
+      "image": "image/027.jpg",
+      "mask": "groundTruth/027.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2096,
+      "image_sha256": "a73ef88d8cce885c5b2bd99f4b90f760d7eec41ed3968d0d5670238ff4bd6bb0",
+      "mask_sha256": "e88ca7a61ec12c8397ea9b618443e40d5ca9222b7f130db0733b6772e8c7339c",
+      "status": "included"
+    },
+    {
+      "id": "028",
+      "image": "image/028.jpg",
+      "mask": "groundTruth/028.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2712,
+      "image_sha256": "a3ed1099a3294eb81bff5de16f433cbb33f465fb1f3288b82f1fe1c5a4545f97",
+      "mask_sha256": "6845fcc814314140978fd8d8d7605acff68d93bb90318c57aa4bf16bc62bb68c",
+      "status": "included"
+    },
+    {
+      "id": "029",
+      "image": "image/029.jpg",
+      "mask": "groundTruth/029.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2314,
+      "image_sha256": "1848d7257469b19d5764ee8c140f40ad51279cdc200ba45a4553dcdd972a57da",
+      "mask_sha256": "b0e885ae39ef58ec60ddab8ad0eb015baa24997d7a53c431eab509b1981879e8",
+      "status": "included"
+    },
+    {
+      "id": "030",
+      "image": "image/030.jpg",
+      "mask": "groundTruth/030.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1989,
+      "image_sha256": "93ee09c5e35d3efe37f41e08e72f22f58c5f3b3bd31c6d91e8366bd264963766",
+      "mask_sha256": "edc3c3bb9ee52539f794dfe524e35aabb73588ea2069568d22550f56c106bc10",
+      "status": "included"
+    },
+    {
+      "id": "031",
+      "image": "image/031.jpg",
+      "mask": "groundTruth/031.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 3183,
+      "image_sha256": "2676fbf97844daf75962a743bd0cb7173ae4278cc07a970d8fc143247df62c98",
+      "mask_sha256": "930a69a8e63868b82b3e08eee58d2a1b830d00e4bd0ae93f91bd3f20ae0a0506",
+      "status": "included"
+    },
+    {
+      "id": "032",
+      "image": "image/032.jpg",
+      "mask": "groundTruth/032.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2321,
+      "image_sha256": "24678785b97a4b1ab9868239f26758be4e7b48938a3a23357f91a654e7a260c8",
+      "mask_sha256": "e9f0b1cb69ab3c7283cfe1bb87ec69ed4fbe27b262448fcaec514aaa4d8ab40d",
+      "status": "included"
+    },
+    {
+      "id": "033",
+      "image": "image/033.jpg",
+      "mask": "groundTruth/033.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1551,
+      "image_sha256": "7598c5dc369523b3d7d0dd36a8af7af8288d6b001cb404d5ca49f69fa1982868",
+      "mask_sha256": "7976fc026be59d2c43124d53d75e4693aa63fa0c85b41ed160ece8a934c8efd9",
+      "status": "included"
+    },
+    {
+      "id": "034",
+      "image": "image/034.jpg",
+      "mask": "groundTruth/034.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 3971,
+      "image_sha256": "adfe5af863fad0ddd725ccf2bfce66d73013d0b2c0ede9eda308bb6a6815e79e",
+      "mask_sha256": "12f229bd47956febd1fe69078c303a57aaa257ffdd5d390397834469a097d72d",
+      "status": "included"
+    },
+    {
+      "id": "035",
+      "image": "image/035.jpg",
+      "mask": "groundTruth/035.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 9552,
+      "image_sha256": "803a794ec9458b80e8f2c79a71294ffbd1134071079295b2e882aa127ec97e02",
+      "mask_sha256": "9a776a64224f65b713029f6959dc9fefd92feb9eda0acfd94db3065c4b1d8619",
+      "status": "included"
+    },
+    {
+      "id": "036",
+      "image": "image/036.jpg",
+      "mask": "groundTruth/036.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 7778,
+      "image_sha256": "7fd05264c409077836a5ab27d50113a85eb81db7b2a4082e8ec9f14dd7549a58",
+      "mask_sha256": "107849e97f912d220e98649827070f6d17183d6d0e470269d2faaccf6b756698",
+      "status": "included"
+    },
+    {
+      "id": "037",
+      "image": "image/037.jpg",
+      "mask": "groundTruth/037.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 3731,
+      "image_sha256": "cda8e65e9bd724514e265e48c05f9dcdce8cd8388354acd9bbcb315c6eaafa8d",
+      "mask_sha256": "17897d8264ee214d0a8d0b59ce29831fe5507206fa0849110d85706a38cd4f44",
+      "status": "included"
+    },
+    {
+      "id": "038",
+      "image": "image/038.jpg",
+      "mask": "groundTruth/038.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1572,
+      "image_sha256": "759b2f4634fc0dd21a790306dc57d99755997f3e977c07f2fde3099f9623d80c",
+      "mask_sha256": "8c9fd80fbd1c8eea7ec365b9a7e62db70d88e2d097ee6a39845d67deab750d52",
+      "status": "included"
+    },
+    {
+      "id": "039",
+      "image": "image/039.jpg",
+      "mask": "groundTruth/039.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1273,
+      "image_sha256": "091abe295bbbe4711acb72d377246a59528ddfe0487ce4fa01c98024e82a5399",
+      "mask_sha256": "d4fb53be0c3e213ab124476a25a009ef49efe1416f4e7ac6519a25fc73851b00",
+      "status": "included"
+    },
+    {
+      "id": "040",
+      "image": "image/040.jpg",
+      "mask": "groundTruth/040.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2326,
+      "image_sha256": "e04d1d703468cec78c8a80ca110dc95e2b1e3c342f4b4794d51b2bc01cf2b4ee",
+      "mask_sha256": "1af6d7efde1167e7c5acdf42fdafa850ea0b93a7da6dea0a3daf71b031cc9dd3",
+      "status": "included"
+    },
+    {
+      "id": "041",
+      "image": "image/041.jpg",
+      "mask": "groundTruth/041.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 3040,
+      "image_sha256": "ee1a30f7aae89aab25fa861a55ae65f9a0ac364beee028a999778eb0beb4a1da",
+      "mask_sha256": "53de1301b158b909b89deb4fe958dadf373ee93c20ade682ab477a0b25d8315b",
+      "status": "included"
+    },
+    {
+      "id": "042",
+      "image": "image/042.jpg",
+      "mask": "groundTruth/042.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2278,
+      "image_sha256": "c44feedb47be5bff3895a897c7d57243e06c5cd707466189281feef6c0d14318",
+      "mask_sha256": "e81098a5e23442ba8f27de7351df0a3007c02eba8d7d2bb3c1499d8ae26db383",
+      "status": "excluded"
+    },
+    {
+      "id": "043",
+      "image": "image/043.jpg",
+      "mask": "groundTruth/043.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 987,
+      "image_sha256": "4bf13c9c77ebcb1a1cf54e969b05f04424fba8cedd1106127abc8ebacadad3ce",
+      "mask_sha256": "54d044a7ee3452c86a2d5d5f1a6d4d6e0fe037f6427689bba5c3ff1657cb59d2",
+      "status": "included"
+    },
+    {
+      "id": "044",
+      "image": "image/044.jpg",
+      "mask": "groundTruth/044.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2089,
+      "image_sha256": "4437821c20acae2f562cf96b2cea76aa17b67bc4a1ca3f03910d83d3fe36227c",
+      "mask_sha256": "6b622e57c833abee0465176135c98600236e71f9e484843c30ba9e1887fea09b",
+      "status": "included"
+    },
+    {
+      "id": "045",
+      "image": "image/045.jpg",
+      "mask": "groundTruth/045.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1692,
+      "image_sha256": "78a348dd4136bca05ed4b47b5d8fcc60407dd79765c55e327d08156ec8475c03",
+      "mask_sha256": "964075447f59c6b1d68b767772e36348802c87fa5cc847fe5b1054d1e18d1c98",
+      "status": "included"
+    },
+    {
+      "id": "046",
+      "image": "image/046.jpg",
+      "mask": "groundTruth/046.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2886,
+      "image_sha256": "a653e3dc8dec9bfd7c4a0b5627d6239d235fe6dd5065c4417aba537090a18021",
+      "mask_sha256": "9e6dc3fd6f735315f8b6aea79d54500d90ef386cf92d95aad4f1a74628a5decc",
+      "status": "included"
+    },
+    {
+      "id": "047",
+      "image": "image/047.jpg",
+      "mask": "groundTruth/047.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1766,
+      "image_sha256": "bf9cc5a6421aacf7a0c711d5206ab1b483c3153415c6cc99d9fda14917b27430",
+      "mask_sha256": "867058956dac8a9212e6c6401b9471cfc74e802b84b9cff9eaf475e5736cdd4b",
+      "status": "included"
+    },
+    {
+      "id": "048",
+      "image": "image/048.jpg",
+      "mask": "groundTruth/048.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1839,
+      "image_sha256": "c28a13636cbf093db332097da1de3c925518a1475e78342bb94364e918139bcf",
+      "mask_sha256": "6810ff091c1f860e3fc2d732d7fb7bd025f7a996e4e86e63ab04b8a9692bcfa6",
+      "status": "included"
+    },
+    {
+      "id": "049",
+      "image": "image/049.jpg",
+      "mask": "groundTruth/049.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 540,
+      "image_sha256": "6fb2e32c6eefbe7afdc639c23e81ffb91949d71df02495f2999e86dec2c9503b",
+      "mask_sha256": "9f1a1e2a2ddb9b54a672ff8e48d5d10ba3785de7a23bec2f8c650aebbf0ffa99",
+      "status": "included"
+    },
+    {
+      "id": "050",
+      "image": "image/050.jpg",
+      "mask": "groundTruth/050.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1612,
+      "image_sha256": "ed5f85ba5fba7cb46d2ed81d37fb72b48e320240a8ee3017cc88923224ba8e8c",
+      "mask_sha256": "cd49a221050f742fb395208c0926e7afed41741c8159b41abe0b5d75524ec054",
+      "status": "included"
+    },
+    {
+      "id": "051",
+      "image": "image/051.jpg",
+      "mask": "groundTruth/051.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2514,
+      "image_sha256": "8c6311d0a7ea314321f21a5c0b18f818108d1a1a4a14089daaed83ef906cf887",
+      "mask_sha256": "6816c8f29dd42fe6bb374b2bc292646c8428b5424324befc08817a0806a84e0c",
+      "status": "included"
+    },
+    {
+      "id": "052",
+      "image": "image/052.jpg",
+      "mask": "groundTruth/052.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1541,
+      "image_sha256": "38c85a2414170f8b56bdf157d226e0817e1cf29bdd90447f61bf7f7b159ad9e2",
+      "mask_sha256": "bbbf354c34a9e267e866e3fe119d7a53af580d715c3bfb136d363e1e8b9434bc",
+      "status": "included"
+    },
+    {
+      "id": "053",
+      "image": "image/053.jpg",
+      "mask": "groundTruth/053.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1416,
+      "image_sha256": "5a09aeef5318c419e2719d17f9bc8d6d8f2113fbaa8341c1c7723adc4181a662",
+      "mask_sha256": "0898f3b374f1c1120cda45b7dbd83a86f081216f7712ba7635e1ba32383910fe",
+      "status": "included"
+    },
+    {
+      "id": "054",
+      "image": "image/054.jpg",
+      "mask": "groundTruth/054.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 3267,
+      "image_sha256": "e32fd35cc4fe84d6c5e43b5b53d87c32258c323a3ac3c7edd463c59a0a33e82e",
+      "mask_sha256": "c8b9bacea6bbc3bd876604526191e3b553345ac946dc720d42dac1d3a54e65e9",
+      "status": "included"
+    },
+    {
+      "id": "055",
+      "image": "image/055.jpg",
+      "mask": "groundTruth/055.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2481,
+      "image_sha256": "ba3116bae83ba91b3d09b57f4277f305369509df82ca4c27a74345835f6d2576",
+      "mask_sha256": "f3020669e77795eaa54450bebe11e0039fdc70ee867aba23efa0fcc55abf934b",
+      "status": "included"
+    },
+    {
+      "id": "056",
+      "image": "image/056.jpg",
+      "mask": "groundTruth/056.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 985,
+      "image_sha256": "477a007a17a2274e64e5a39a24a0c7dedbe1969161b26bded8fc90d3dfa49cee",
+      "mask_sha256": "88d46a5a6a39c62245bbb659398ec368f493b1296bfbc5f8c436d3f641c8b31d",
+      "status": "included"
+    },
+    {
+      "id": "057",
+      "image": "image/057.jpg",
+      "mask": "groundTruth/057.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1363,
+      "image_sha256": "abf69a3a6a848e051164aa72dc1501970869e211933f2da52a079254536baac3",
+      "mask_sha256": "e89538b2b961e903801b239c4fa5d7b449457c86b0e989058a4b2b4dd0fd19c4",
+      "status": "included"
+    },
+    {
+      "id": "058",
+      "image": "image/058.jpg",
+      "mask": "groundTruth/058.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1151,
+      "image_sha256": "d129a28fe5f9b7f0c496fd1e7f998eebc6eb7b206148deb924ba8424aa8af740",
+      "mask_sha256": "db45b577811159dcbfb8325011be42cb39a4662b6c43fc9a54c93a2ae50d1bf8",
+      "status": "included"
+    },
+    {
+      "id": "059",
+      "image": "image/059.jpg",
+      "mask": "groundTruth/059.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1121,
+      "image_sha256": "2d1c7b6ee7f6d4221e3dd0bafa8d864ce3a4ab367781c47f9f3403cc7bfdcbc4",
+      "mask_sha256": "74aaed8b889dbd6e2f2b025b9609a4c4fa4a439d6cad816c7335976bfa812020",
+      "status": "included"
+    },
+    {
+      "id": "060",
+      "image": "image/060.jpg",
+      "mask": "groundTruth/060.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2684,
+      "image_sha256": "46ade78d34b5eb580b19222589befdcd5b7a2c7c7cbac2e31e341a189ecbc8b5",
+      "mask_sha256": "6b3497756f997f2f844f7fa4231c1a2107ac937125b5b4876c52f5de5a8b6bce",
+      "status": "included"
+    },
+    {
+      "id": "061",
+      "image": "image/061.jpg",
+      "mask": "groundTruth/061.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1732,
+      "image_sha256": "9acfcbaff3aa0e97aa02bb1234c4f402942f75cf63eb18986548ebc0d8a36071",
+      "mask_sha256": "af8c5d548771ebfd2a92cfae7e3273ce17e29455a4fa788baee15760b2d2b296",
+      "status": "included"
+    },
+    {
+      "id": "062",
+      "image": "image/062.jpg",
+      "mask": "groundTruth/062.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1334,
+      "image_sha256": "2eea9bd4ad2d470077cf00a031ab7261d0b1d7111154548fc7b5fa55077647e9",
+      "mask_sha256": "7e368b9e28e929def6a61e1ef4739be25aed6b32cf6488847cc22f8c3259dda1",
+      "status": "included"
+    },
+    {
+      "id": "063",
+      "image": "image/063.jpg",
+      "mask": "groundTruth/063.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1791,
+      "image_sha256": "bfb7cec51940af4d18ce7dd6bb256797a9a30673cec825d72747c21b1e233757",
+      "mask_sha256": "066f4228136cf750ee8f9d562dca3ce7f067913ca69480dddee2ea57cccb8fd8",
+      "status": "included"
+    },
+    {
+      "id": "064",
+      "image": "image/064.jpg",
+      "mask": "groundTruth/064.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1990,
+      "image_sha256": "a5189fa19a58bd1fedca931c9df5ac80a706f36de85c8d8e582c6cc0c7220a53",
+      "mask_sha256": "99fc522295c5f700363dffa1bd91433e706ee0811b07cf7c3d59c25b13ff99fc",
+      "status": "included"
+    },
+    {
+      "id": "065",
+      "image": "image/065.jpg",
+      "mask": "groundTruth/065.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2278,
+      "image_sha256": "015926187e290ea52389a28deb762aa90c829327b035a387ade46bdd1db838f0",
+      "mask_sha256": "f4003e8094e2c6c781df1d10240c620d29286d268f3cc8e8f97973c3f913143c",
+      "status": "included"
+    },
+    {
+      "id": "066",
+      "image": "image/066.jpg",
+      "mask": "groundTruth/066.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2818,
+      "image_sha256": "bff1330990ce218456f0f933fe89018e0b5409c819326668a9644560b7be67a7",
+      "mask_sha256": "c5883e2b6172592398352766b12d4fb387df71da68425367aa16ad2dd1116348",
+      "status": "included"
+    },
+    {
+      "id": "067",
+      "image": "image/067.jpg",
+      "mask": "groundTruth/067.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2369,
+      "image_sha256": "e84bdc53622a159fafc82164568d8055b7c8aea286c7bc5ed8b8bdac740e2290",
+      "mask_sha256": "db5526738b1d471991b22e73f4cb4f107e45e7042325a76013aaf2190d5875a9",
+      "status": "included"
+    },
+    {
+      "id": "068",
+      "image": "image/068.jpg",
+      "mask": "groundTruth/068.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 4987,
+      "image_sha256": "bf05bf0fe4d604e4695cdc4e748a38187402a02691d330756098650269195363",
+      "mask_sha256": "34d79672865c0ded22a016fc3cd0073d2147b6532c93c985dd4039fe8dbc2597",
+      "status": "included"
+    },
+    {
+      "id": "069",
+      "image": "image/069.jpg",
+      "mask": "groundTruth/069.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1896,
+      "image_sha256": "a026a3f0d1577f1fa127e337ea69428271276907bcf15815ce1e3d87054188f5",
+      "mask_sha256": "10fcecdc15b797a65edf3ac9870ff8c6b01f0b2c5a96e80456c589498d456532",
+      "status": "included"
+    },
+    {
+      "id": "070",
+      "image": "image/070.jpg",
+      "mask": "groundTruth/070.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1321,
+      "image_sha256": "733cb17a364299f6340e91044a4fffb9f03c58f5aab0e1f86ee3c36fbf41f5e0",
+      "mask_sha256": "4499024a81ae4e09d7e8a02754c47cec63937d3cfbd39e041b0a773a3876e9f4",
+      "status": "included"
+    },
+    {
+      "id": "071",
+      "image": "image/071.jpg",
+      "mask": "groundTruth/071.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 4018,
+      "image_sha256": "b7ffd60f4e851b8ead8aedcf305ec959228e1b328577b85c2cb49aecc14df4ed",
+      "mask_sha256": "56642614991566bf56643baa548cbbe29753f843441255afe0caee380273eb62",
+      "status": "included"
+    },
+    {
+      "id": "072",
+      "image": "image/072.jpg",
+      "mask": "groundTruth/072.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2152,
+      "image_sha256": "252b551f44956915ddf94acd2c6e83156793838719c11d398016c33ed155f1d3",
+      "mask_sha256": "b188580ae6c0575fe49728cf08a7fbbe63364a80c995b3f9a60ec907eeb73143",
+      "status": "included"
+    },
+    {
+      "id": "073",
+      "image": "image/073.jpg",
+      "mask": "groundTruth/073.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2069,
+      "image_sha256": "bec4d2d0d4d722d0f6e7c5ad73d385b029bfbe9b0632640c4b4d45f27b3a70c6",
+      "mask_sha256": "4a95fffee706508664a5e18d1182d552c7c2072e862006a68958d5be5115a114",
+      "status": "included"
+    },
+    {
+      "id": "074",
+      "image": "image/074.jpg",
+      "mask": "groundTruth/074.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2326,
+      "image_sha256": "979f891197a1d00b15efb3002981d1258caa08374ac53d0d2afc0ab589337cf9",
+      "mask_sha256": "96b7326261b000cef4d127f05a189854193a2791b682379fc3f7e910b346775f",
+      "status": "included"
+    },
+    {
+      "id": "075",
+      "image": "image/075.jpg",
+      "mask": "groundTruth/075.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 3260,
+      "image_sha256": "84750dc62fabf2d95a4d5478b6e49cb0de5be1deec42179bd9510449e66a72e4",
+      "mask_sha256": "f61663d26fb06ef89b71516f63a7cc8a2b1f19fb59e256b360254d5aaeb2e88f",
+      "status": "included"
+    },
+    {
+      "id": "076",
+      "image": "image/076.jpg",
+      "mask": "groundTruth/076.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2799,
+      "image_sha256": "bac897d07471b22f273609e41c5415c12469ff3500d49d3cbde83b6a296796dc",
+      "mask_sha256": "91d1f9621f887ce54b818f1f0577524693dc6cfd0e4054a7e408595a4681c7c2",
+      "status": "included"
+    },
+    {
+      "id": "077",
+      "image": "image/077.jpg",
+      "mask": "groundTruth/077.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 3953,
+      "image_sha256": "80d43099a9ed9d46a8cd225912b429702f724df38c849e434299fec4cc023396",
+      "mask_sha256": "404de27760db2456ab17945e02d9311fdf43ecdeecae65580648ab8195b0fe70",
+      "status": "included"
+    },
+    {
+      "id": "078",
+      "image": "image/078.jpg",
+      "mask": "groundTruth/078.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2160,
+      "image_sha256": "566810fc35332e4fa54eeb4ed5647c241e9dffbf9e165afc41bcbf6f84681c2d",
+      "mask_sha256": "7060a7bec0340f7b634c56f5405987a853ebf1a2f11c7a3bacf7a31630735051",
+      "status": "included"
+    },
+    {
+      "id": "079",
+      "image": "image/079.jpg",
+      "mask": "groundTruth/079.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1523,
+      "image_sha256": "2fd6a414f5f540377a620db4afdd548f5663dcbab8df54f233c38a1c110b0a14",
+      "mask_sha256": "efd68991c4457610929eeda80605d4630a1f36c451825c0291c495960ddcd033",
+      "status": "included"
+    },
+    {
+      "id": "080",
+      "image": "image/080.jpg",
+      "mask": "groundTruth/080.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2642,
+      "image_sha256": "ce7a33b234040f26594c59d2d9371f6ea380023abb7037545061038808ccb57f",
+      "mask_sha256": "47f798c2dafe09df12c21be907dd3442be130c46fd6fcf872f41f3b6a0c2959a",
+      "status": "included"
+    },
+    {
+      "id": "081",
+      "image": "image/081.jpg",
+      "mask": "groundTruth/081.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2920,
+      "image_sha256": "6a71051dd75c48157053dcd2342ba719b8f8251b5327961599ec23e2b94e9af7",
+      "mask_sha256": "529ca30c02b9c092c2b4b8d1239ca5a15831eb3b112a48e606bf7cd26df0f5cc",
+      "status": "included"
+    },
+    {
+      "id": "082",
+      "image": "image/082.jpg",
+      "mask": "groundTruth/082.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1676,
+      "image_sha256": "033248d061c411f2a76563dbb76544b77f699241e765613e23d9ab06c169441a",
+      "mask_sha256": "e7c9f86c92cbc6487000a4ee49686cbfd46eb7626a4cdc50c2b4983c0006de61",
+      "status": "included"
+    },
+    {
+      "id": "083",
+      "image": "image/083.jpg",
+      "mask": "groundTruth/083.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2215,
+      "image_sha256": "9d812de8419c935c92a4ab0bbd67a2448c399bd13a2b9ff4b2c25e72071560ec",
+      "mask_sha256": "faee3842b4bf19c8e5aa19eb250257bb5685abae1c0ffc650306d386437752c2",
+      "status": "included"
+    },
+    {
+      "id": "084",
+      "image": "image/084.jpg",
+      "mask": "groundTruth/084.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 3659,
+      "image_sha256": "12fb7fd41b4a0b00f5743f31f48959b316f535b04576e3426d2cf045713b1e77",
+      "mask_sha256": "12d446d873179532fb697e069ac097cc5072e63d5181e9c8d9fb6ed5abfad875",
+      "status": "included"
+    },
+    {
+      "id": "085",
+      "image": "image/085.jpg",
+      "mask": "groundTruth/085.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 3385,
+      "image_sha256": "c7591f31ef6c7d5383102b6c12d0aae1d850b22e81fb16929cde9ccb4509b2fb",
+      "mask_sha256": "1be28aefb823c07bf583f109884510dfd7bbf89cb550960771793098e6cd9661",
+      "status": "included"
+    },
+    {
+      "id": "086",
+      "image": "image/086.jpg",
+      "mask": "groundTruth/086.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1114,
+      "image_sha256": "28535a8c9fc38f02c0267e6911566f8947b23e84ef5ed33f3f8206e2f56b579f",
+      "mask_sha256": "145af7920e663c7c59fa759a096a7e8034b34498bc63d32209fab7173c789f9a",
+      "status": "included"
+    },
+    {
+      "id": "087",
+      "image": "image/087.jpg",
+      "mask": "groundTruth/087.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1540,
+      "image_sha256": "11961ca02d6b6da05fa9b6325f474400a74b9c8feb9c3f22ed4942a8b3659b80",
+      "mask_sha256": "11a1ded4347cdcee5413b7a45d0aef6e1658a5984694328b74c371be6640b756",
+      "status": "included"
+    },
+    {
+      "id": "088",
+      "image": "image/088.jpg",
+      "mask": "groundTruth/088.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1831,
+      "image_sha256": "90ae87db88821b98787f8841f4cef413552003261ebd65e7c77f108a951bae06",
+      "mask_sha256": "59bab70f67828b48a947bd2657f1002ee3b4ac2a77134f1b71be3f4753e59eaa",
+      "status": "included"
+    },
+    {
+      "id": "089",
+      "image": "image/089.jpg",
+      "mask": "groundTruth/089.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2237,
+      "image_sha256": "a20b503383209daf990ad1555ca9c0ea356ed1a456f6632662a57fda4e66fda7",
+      "mask_sha256": "79fcf19c873b3c9b49689a7fe5ba50968072f4b10c34746ad826cf1db70ced86",
+      "status": "included"
+    },
+    {
+      "id": "090",
+      "image": "image/090.jpg",
+      "mask": "groundTruth/090.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 3060,
+      "image_sha256": "94456f9c0be6933edd81de28624bd237f9bbd6f205d7c2e78dc3525414530063",
+      "mask_sha256": "c3d025584620f6bcc087a6bf790646df08e7e4ad528d742cc369ac5b26638e8e",
+      "status": "included"
+    },
+    {
+      "id": "091",
+      "image": "image/091.jpg",
+      "mask": "groundTruth/091.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 3228,
+      "image_sha256": "45fef926800fde138bfcac02bcaf977393852b5509c4e8d7fbdce81d825a3b5d",
+      "mask_sha256": "93d7f8e6417f029a3255ec12527e643f09f210cc30a5c61279bbdf23e7f9c75a",
+      "status": "included"
+    },
+    {
+      "id": "092",
+      "image": "image/092.jpg",
+      "mask": "groundTruth/092.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2183,
+      "image_sha256": "bf57e6efe95b0c1e8789835aa1bddfd4a5c9da1113a2debdea4525364c4acfdc",
+      "mask_sha256": "6c3eb12d944ed6fd7b23b0f843f89484d426f6bb5ff3269e31fb62403eb17285",
+      "status": "included"
+    },
+    {
+      "id": "093",
+      "image": "image/093.jpg",
+      "mask": "groundTruth/093.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 7133,
+      "image_sha256": "c753e7c44f8da0ed9a2ba3a08d2d3d1f60b6d89268f6560fbb72d57c363a055b",
+      "mask_sha256": "b6327536dc505b317e189f1500f73928a90514d5721ea474ca22f6c2aeb403bc",
+      "status": "included"
+    },
+    {
+      "id": "094",
+      "image": "image/094.jpg",
+      "mask": "groundTruth/094.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1438,
+      "image_sha256": "4cc00fa59ab413bd40b1f6587bfa3b6ad003dc3864ca47f00631f1529cb25c78",
+      "mask_sha256": "604bb7ea30ceaa1d720ff5c2b8dfecff2dc4b040ea0b34af1e00b370dfc27736",
+      "status": "included"
+    },
+    {
+      "id": "095",
+      "image": "image/095.jpg",
+      "mask": "groundTruth/095.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1543,
+      "image_sha256": "44ed67d7c617f4226f2f233fbe080d0c795428e6b35dccde53c71ec1f9831c9d",
+      "mask_sha256": "9623ac827e6d8204870dcf245e5d655d3615ac2d59e929f57a7d109ed36cb3a1",
+      "status": "included"
+    },
+    {
+      "id": "096",
+      "image": "image/096.jpg",
+      "mask": "groundTruth/096.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2021,
+      "image_sha256": "4860c0b3c893b5de54234414a43521d61f633851f9fe7bf204b3994bd77a1d49",
+      "mask_sha256": "a0a0bca03e8df591ca5ba29fcc763aeaeec8fd3916b3620c7ca5c3cd7e4c9766",
+      "status": "included"
+    },
+    {
+      "id": "097",
+      "image": "image/097.jpg",
+      "mask": "groundTruth/097.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 9724,
+      "image_sha256": "73a926ba1b7f12d1991820b81b6ee1a5e98b9fc2bdcce3df910af66c112dc889",
+      "mask_sha256": "add6e5733bcacdba70ecd642bad29b0ce650258dd988b45cf0b7907ec38246e4",
+      "status": "included"
+    },
+    {
+      "id": "098",
+      "image": "image/098.jpg",
+      "mask": "groundTruth/098.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2164,
+      "image_sha256": "822a6648b777d503b92cd796582bf2aac2a932f2e5f84c2d028abafcb1cf2a1c",
+      "mask_sha256": "2670cd7e61364a119f7619c6f0a04cb5ec7829b90be2512fc7cbbd09c9648205",
+      "status": "included"
+    },
+    {
+      "id": "099",
+      "image": "image/099.jpg",
+      "mask": "groundTruth/099.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1395,
+      "image_sha256": "2b7bc3a99334d6c3a9a6fb02e8497d491e19d845ee9d2c54879c458e94967568",
+      "mask_sha256": "997d4dedacafd8f5d212a55222b9977fa7225c3718af1a751795ac45d73bd88d",
+      "status": "included"
+    },
+    {
+      "id": "100",
+      "image": "image/100.jpg",
+      "mask": "groundTruth/100.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1256,
+      "image_sha256": "a6b25e1535e00cac887a015c6ee207fc8b338a80e154953cd753b876531f0953",
+      "mask_sha256": "204ff0696ab5393b965438646df8b06547435ab9320fd97e3f24c4ebbdca0dbb",
+      "status": "included"
+    },
+    {
+      "id": "101",
+      "image": "image/101.jpg",
+      "mask": "groundTruth/101.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 8859,
+      "image_sha256": "b251104fd92ea1cf1dc364932ac944ed7f9932e727903bcd5a12af4b6a37fc2e",
+      "mask_sha256": "90f019031aadb2c2d34572b9df0092fa53094466d83306e11bee8188999e674f",
+      "status": "included"
+    },
+    {
+      "id": "102",
+      "image": "image/102.jpg",
+      "mask": "groundTruth/102.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2695,
+      "image_sha256": "a9fafd0e0906fbc346227731fd77a8bb3a297747374ab8cd7dc4dbdb3c510bdd",
+      "mask_sha256": "81946b9763b6b0805e273bf14d94e2e8b0d3dd57c44a20cc10cb4f5696daaa24",
+      "status": "included"
+    },
+    {
+      "id": "103",
+      "image": "image/103.jpg",
+      "mask": "groundTruth/103.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1393,
+      "image_sha256": "396a164cc908350426fcada0bf1e95dccda4d6cc271b93df259ce2ee8018f1b3",
+      "mask_sha256": "91fa9e775df28a0c5afb1191b39f3d435c41fbf8483d0489320632489a964cc2",
+      "status": "included"
+    },
+    {
+      "id": "104",
+      "image": "image/104.jpg",
+      "mask": "groundTruth/104.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1339,
+      "image_sha256": "3799b57041545a5b44c56f7cb0b2515698001284b8264e5abda19e204a8b6fbf",
+      "mask_sha256": "a5873c1fffe8bc07991d7d17b760ea454f489138ef4053410f099cbc1a32e88a",
+      "status": "included"
+    },
+    {
+      "id": "105",
+      "image": "image/105.jpg",
+      "mask": "groundTruth/105.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1313,
+      "image_sha256": "b9515fa66a1a75bec8c98fcefabbe95cdf710e98ee9e23e1f18c73f81aa94a8b",
+      "mask_sha256": "9a60fdf4fd171196a32c5603d8576be58a60448934358101e7006a339ed15c51",
+      "status": "included"
+    },
+    {
+      "id": "106",
+      "image": "image/106.jpg",
+      "mask": "groundTruth/106.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1618,
+      "image_sha256": "7bda5d8462ccac4646b4a320f86d9eb2ef2a9b6090e92a8d69ece39d0955707b",
+      "mask_sha256": "27c5590c75fb343aa3467d296d9763281ded3eb92623ae3d01e8e29075d9792a",
+      "status": "included"
+    },
+    {
+      "id": "107",
+      "image": "image/107.jpg",
+      "mask": "groundTruth/107.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2213,
+      "image_sha256": "0d73040ef13cab8d077830371b8ee4e6bfa6c27bba6a9708446df16fee3433c5",
+      "mask_sha256": "8e126723b7e16c925fed16bc48051a8c910f4c7892da2d4e42636da478e97082",
+      "status": "included"
+    },
+    {
+      "id": "108",
+      "image": "image/108.jpg",
+      "mask": "groundTruth/108.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1729,
+      "image_sha256": "59c94fd58dca522afb8dbf61b2145ac182d6850600eb1e21515e9333dabae706",
+      "mask_sha256": "bea6f093e87bc5990ccf6558ffb81a14075d898ef115e24f25414b27b08bc722",
+      "status": "included"
+    },
+    {
+      "id": "109",
+      "image": "image/109.jpg",
+      "mask": "groundTruth/109.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2297,
+      "image_sha256": "146e9b170fed7d04d0993a5931d825fb8f2ccaffbc33e6eca16381b6d3f6b18a",
+      "mask_sha256": "6aa5460d39322e103124a02560d7efc9556205cc06cb8b657cb2fe6bc50a1170",
+      "status": "included"
+    },
+    {
+      "id": "110",
+      "image": "image/110.jpg",
+      "mask": "groundTruth/110.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1217,
+      "image_sha256": "e232898f027f4a56df763abd684d85e047327623f311cae8112f449c0fe07e46",
+      "mask_sha256": "3ad7aa838ac57f79e76db70dae8710551d926b104b9cbee789760b12b655c14b",
+      "status": "included"
+    },
+    {
+      "id": "111",
+      "image": "image/111.jpg",
+      "mask": "groundTruth/111.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1698,
+      "image_sha256": "805c8dfe8dfe7935b14ba81ca1636c360ed9a0ae907446c0ff8903789a942a8c",
+      "mask_sha256": "f01a0d13ef765e625d04f2a133f0a23f77e06c450ec17c06c91a8b86447ae79a",
+      "status": "included"
+    },
+    {
+      "id": "112",
+      "image": "image/112.jpg",
+      "mask": "groundTruth/112.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1649,
+      "image_sha256": "bb986015a419b40904cdbc1646baa500b272b32b80e37295b1811e67b627f44b",
+      "mask_sha256": "28ef7b8def8891612930594e2b75c95c1c2b7f523fecdecc271831e39b828a9e",
+      "status": "included"
+    },
+    {
+      "id": "113",
+      "image": "image/113.jpg",
+      "mask": "groundTruth/113.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1633,
+      "image_sha256": "1d0387d0ae597ff39dbe602a7eb783286b53854f2bf68cfbdf6d28b972733eed",
+      "mask_sha256": "50b6d68bf50acf2ae3916eceeb6fff52ab91cad607ba06b5b181ac7daab597db",
+      "status": "included"
+    },
+    {
+      "id": "114",
+      "image": "image/114.jpg",
+      "mask": "groundTruth/114.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1586,
+      "image_sha256": "cbf5ae93aad7c0a6638aa6acf850c02b632f99dc13326147cbb365c3d1998815",
+      "mask_sha256": "8bacdd827e0a460ee02d5fe76909e0a4e5b151806da95e47c543ac9e6c5b1572",
+      "status": "included"
+    },
+    {
+      "id": "115",
+      "image": "image/115.jpg",
+      "mask": "groundTruth/115.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2163,
+      "image_sha256": "b02439c8c478df5218456ae8a3046e4b35ea8a739653c189542dedf5dda767bf",
+      "mask_sha256": "945b370290ff20a656a54ca99181fa049f01912cb7fc0f10f4f6f95bfe6080b3",
+      "status": "included"
+    },
+    {
+      "id": "116",
+      "image": "image/116.jpg",
+      "mask": "groundTruth/116.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1509,
+      "image_sha256": "e5e176cb3711f722786ff5fcbf206186ced72c4354efdeab2ebb13da3b2955c8",
+      "mask_sha256": "858960c197095c6f309e624ae0b4a47907972be2e06d7ca29ab43ec58911eb4a",
+      "status": "included"
+    },
+    {
+      "id": "117",
+      "image": "image/117.jpg",
+      "mask": "groundTruth/117.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 2256,
+      "image_sha256": "516626a5c6087e0e80e2bd2430bc82ec37573cf9db0111df4c20c75ad2ae42e4",
+      "mask_sha256": "47ef4c2ecbf904b9b85095275abd86c509862a17e9b5a6192e872062ba7c6e1c",
+      "status": "included"
+    },
+    {
+      "id": "118",
+      "image": "image/118.jpg",
+      "mask": "groundTruth/118.mat",
+      "width": 480,
+      "height": 320,
+      "crack_pixels": 1273,
+      "image_sha256": "7c469aad80ebdf86eaaba04dace1476ddde85b358d2b90061d71ed331c93f68f",
+      "mask_sha256": "a9ad08d44568728b18b04da59e05a4632e3f6385ef7c470cb7f724dce5bc7db9",
+      "status": "included"
+    }
+  ],
+  "issues": [
+    {
+      "severity": "warning",
+      "id": "042",
+      "detail": "Published photograph/annotation mismatch; excluded"
+    },
+    {
+      "severity": "info",
+      "id": "201",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "202",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "203",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "204",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "205",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "206",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "207",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "208",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "301",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "302",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "303",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "304",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "305",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "306",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "307",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "308",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "309",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "310",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "311",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "312",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "313",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "314",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "315",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "316",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "317",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "318",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "319",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "320",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "321",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "322",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "323",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "324",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "325",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "326",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "327",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "328",
+      "detail": "Missing annotation"
+    },
+    {
+      "severity": "info",
+      "id": "329",
+      "detail": "Missing annotation"
+    }
+  ]
+}

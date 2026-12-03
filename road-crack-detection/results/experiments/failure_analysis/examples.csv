@@ -1,0 +1,16 @@
+category,method,image_id,f1,fp,fn,observation,figure
+lowest_f1,otsu,118,0.0274760383386581,78989,155,Ranked by f1 for otsu,examples/otsu__118.png
+false_positives,otsu,076,0.0558774834437086,86444,234,Ranked by fp for otsu,examples/otsu__076.png
+missed_cracks,otsu,023,0.0966224662053324,68300,1803,Ranked by fn for otsu,examples/otsu__023.png
+lowest_f1,canny,025,0.0,0,1486,Ranked by f1 for canny,examples/canny__025.png
+false_positives,canny,054,0.1782776801405975,9690,1999,Ranked by fp for canny,examples/canny__054.png
+missed_cracks,canny,097,0.4955216798149356,2958,5547,Ranked by fn for canny,examples/canny__097.png
+lowest_f1,morphology,025,0.0,0,1486,Ranked by f1 for morphology,examples/morphology__025.png
+false_positives,morphology,098,0.1427660478957063,24049,149,Ranked by fp for morphology,examples/morphology__098.png
+missed_cracks,morphology,023,0.0609361702127659,144,5373,Ranked by fn for morphology,examples/morphology__023.png
+lowest_f1,combined,023,0.0448740075940628,112,5422,Ranked by f1 for combined,examples/combined__023.png
+false_positives,combined,065,0.6780704755388299,1586,296,Ranked by fp for combined,examples/combined__065.png
+missed_cracks,combined,097,0.4564055036714907,1102,6523,Ranked by fn for combined,examples/combined__097.png
+shadow_false_positives,otsu,054,0.0554517945822293,63887,1352,"The broad diagonal shadow on the right is labeled as crack across much of its width, outside the annotated horizontal crack.",examples/otsu__054.png
+complex_pavement_texture,morphology,098,0.1427660478957063,24049,149,The detector finds the main crack but also labels dense patches of coarse aggregate above and below it.,examples/morphology__098.png
+low_contrast_crack,combined,025,0.4441833137485311,500,919,"The detector finds parts of the faint crack across the middle of the photo and misses 919 of its 1,486 annotated pixels.",examples/combined__025.png

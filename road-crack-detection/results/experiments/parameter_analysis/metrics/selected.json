@@ -1,0 +1,46 @@
+{
+  "otsu": {
+    "configuration": "otsu_baseline",
+    "parameters": {},
+    "validation_micro_f1": 0.05358111688250288
+  },
+  "canny": {
+    "configuration": "canny_30_90_b7_d12",
+    "parameters": {
+      "low": 30,
+      "high": 90,
+      "blur_size": 7,
+      "min_darkness": 12
+    },
+    "validation_micro_f1": 0.33820170529515076
+  },
+  "morphology": {
+    "configuration": "morphology_k15_t50",
+    "parameters": {
+      "kernel_size": 15,
+      "min_response": 50
+    },
+    "validation_micro_f1": 0.24014743726611754
+  },
+  "combined": {
+    "configuration": "combined_joint_46",
+    "parameters": {
+      "denoise": true,
+      "contrast": false,
+      "refine": true,
+      "filter_size": 5,
+      "filter_sigma": 20.0,
+      "filter_kind": "gaussian",
+      "clip_limit": 2.0,
+      "kernel_size": 27,
+      "fine_kernel_size": 9,
+      "min_response": 6,
+      "threshold_mode": "local",
+      "close_size": 3,
+      "min_area": 96,
+      "min_elongation": 0.0,
+      "percentile": 0.94
+    },
+    "validation_micro_f1": 0.5841738005848687
+  }
+}

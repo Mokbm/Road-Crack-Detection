@@ -1,0 +1,37 @@
+[
+  {
+    "category": "shadow_false_positives",
+    "method": "otsu",
+    "image_id": "054",
+    "image_sha256": "e32fd35cc4fe84d6c5e43b5b53d87c32258c323a3ac3c7edd463c59a0a33e82e",
+    "mask_sha256": "c8b9bacea6bbc3bd876604526191e3b553345ac946dc720d42dac1d3a54e65e9",
+    "parameters": {},
+    "expected_errors": {"fp": 63887, "fn": 1352},
+    "observation": "The broad diagonal shadow on the right is labeled as crack across much of its width, outside the annotated horizontal crack."
+  },
+  {
+    "category": "complex_pavement_texture",
+    "method": "morphology",
+    "image_id": "098",
+    "image_sha256": "822a6648b777d503b92cd796582bf2aac2a932f2e5f84c2d028abafcb1cf2a1c",
+    "mask_sha256": "2670cd7e61364a119f7619c6f0a04cb5ec7829b90be2512fc7cbbd09c9648205",
+    "parameters": {"kernel_size": 15, "min_response": 50},
+    "expected_errors": {"fp": 24049, "fn": 149},
+    "observation": "The detector finds the main crack but also labels dense patches of coarse aggregate above and below it."
+  },
+  {
+    "category": "low_contrast_crack",
+    "method": "combined",
+    "image_id": "025",
+    "image_sha256": "8dae90bbfbd93f6830ee27af68deab6d7b33ea0d2805188672c3c3c36dbadb17",
+    "mask_sha256": "01a3e986e0f08d00edf16a392d4d82f1d8de75af84404d25371c2cc15ea718dc",
+    "parameters": {
+      "denoise": true, "contrast": false, "refine": true, "filter_size": 5,
+      "filter_sigma": 20.0, "filter_kind": "gaussian", "clip_limit": 2.0,
+      "kernel_size": 27, "fine_kernel_size": 9, "min_response": 6, "threshold_mode": "local",
+      "close_size": 3, "min_area": 96, "min_elongation": 0.0, "percentile": 0.94
+    },
+    "expected_errors": {"fp": 500, "fn": 919},
+    "observation": "The detector finds parts of the faint crack across the middle of the photo and misses 919 of its 1,486 annotated pixels."
+  }
+]
